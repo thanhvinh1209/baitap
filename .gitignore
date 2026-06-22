@@ -1,0 +1,25 @@
+# Thư mục cache của Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# File log ghi từ cảm biến
+log.txt
+
+# File âm thanh tạm thời từ bài 3
+input.wav
+
+# Đồ thị ảnh được tạo từ bài 2
+chart.png
+
+# Môi trường ảo (virtual environments)
+venv/
+.venv/
+env/
+
+# Cấu hình IDE cá nhân
+.vscode/
+.idea/
+*.swp
+*.swo
